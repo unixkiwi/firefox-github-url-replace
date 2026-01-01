@@ -1,0 +1,15 @@
+{
+  "manifest_version": 2,
+  "name": "Github URL  Replacer",
+  "version": "1.0",
+  "description": "Redirects search queries to GitHub repos if they match the pattern someusername/some-repo-name.",
+  "permissions": [
+    "tabs"
+  ],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "omnibox": {
+    "keyword": "gh"
+  }
+}
